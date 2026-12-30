@@ -1,0 +1,4 @@
+interface:
+  display_name: "Interfacce, in pratica"
+  short_description: "Rivedi siti e app con la guida UI di 16bit"
+  default_prompt: "Usa $ui-tips per valutare questa schermata e segnalare i problemi in ordine di impatto."
